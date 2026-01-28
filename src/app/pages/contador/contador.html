@@ -1,0 +1,16 @@
+<div class="contador">
+  <h2>Contador</h2>
+
+  <p>Valor: {{ count }}</p>
+
+  <div class="actions">
+    <button class="btn secondary" (click)="decrementar()">-</button>
+    <button class="btn primary cursor-pointer" 
+        [disabled]="count === 10"
+        [class.bg-green-500]="count < 10"
+        [class.bg-amber-500]="count === 10"
+        [class.opacity-50]="count === 10"
+        [class.cursor-not-allowed]="count === 10"
+    (click)="incrementar()" [disabled]="count === 10">+</button>
+  </div>
+</div>
